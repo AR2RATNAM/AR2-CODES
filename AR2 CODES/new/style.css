@@ -1,0 +1,8 @@
+#OK{color:rgb(177, 54, 235); background-color: brown ;}
+body{background-color: brown;color: bisque;}
+.green{color:rgb(255, 0, 0);background-color: aqua;
+background-image: url();}
+.nav{border: solid yellow ; text-align: center;}
+nav{border: solid black;} 
+#left{font-size: 25px; width: 50px; background-color: rgb(61, 163, 21);}
+#right{font-size: 25px; width: 50px; background-color: blue;}
